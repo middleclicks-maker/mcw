@@ -720,7 +720,7 @@ export const team = [
   },
   {
     initial: 'S',
-    name: 'Sunil',
+    name: 'Siba Prasad',
     role: 'Industry & Infrastructure',
     bio: 'Brings 15+ years of professional experience in the power-sector environment — adding perspective on electrical systems, energy, infrastructure and real-world automation.',
     areas: [
@@ -729,7 +729,7 @@ export const team = [
       'Automation Insight',
       'Real-World Applications',
     ],
-    note: "Sunil's professional association is described accurately and does not imply an official institutional endorsement.",
+    note: "Siba Prasad's professional association is described accurately and does not imply an official institutional endorsement.",
   },
 ]
 
