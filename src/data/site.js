@@ -729,7 +729,7 @@ export const team = [
       'Automation Insight',
       'Real-World Applications',
     ],
-    note: "Siba Prasad's professional association is described accurately and does not imply an official institutional endorsement.",
+    
   },
 ]
 
