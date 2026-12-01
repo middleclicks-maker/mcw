@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiddleClick — Future Learning &amp; Innovation Labs</title>
+    <meta
+      name="description"
+      content="MiddleClick brings hands-on AI, IoT, Robotics and Automation learning to every student — starting in Bhubaneswar, expanding across Odisha. Think. Build. Innovate. Transform."
+    />
+    <meta name="theme-color" content="#05070b" />
+    <link rel="icon" type="image/svg+xml" href="/middleclick-logo.svg" />
+    <link rel="apple-touch-icon" href="/middleclick-logo.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MiddleClick — Future Learning & Innovation Labs" />
+    <meta
+      property="og:description"
+      content="We don't just teach technology. We empower students to create with it."
+    />
+    <meta property="og:image" content="/images/ai-robotics-lab.webp" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem('mc-theme')
+          var theme =
+            saved ||
+            (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+          document.documentElement.classList.remove('dark', 'light')
+          document.documentElement.classList.add(theme)
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
