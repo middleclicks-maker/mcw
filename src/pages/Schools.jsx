@@ -288,7 +288,7 @@ export default function Schools() {
                     Already engaged with
                   </p>
                   <p className="mt-1.5 text-sm font-medium text-fg">
-                    {schoolsEngaged.slice(0, 5).join(' · ')}
+                    Several Schools and Institutions of repute across Bhubaneswar and Cuttack, Odisha, India.
                   </p>
                 </div>
                 <a href={`mailto:${site.email}`} className="btn btn-primary btn-sm">
