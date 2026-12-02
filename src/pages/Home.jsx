@@ -169,7 +169,7 @@ export default function Home() {
       </section>
 
       {/* ------------------------------------------------------- SCHOOL STRIP */}
-      <div className="border-y border-line bg-bg-soft py-6">
+      {/* <div className="border-y border-line bg-bg-soft py-6">
         <div className="wrap">
           <p className="mb-4 text-center font-mono text-[0.6rem] uppercase tracking-[0.22em] text-muted">
             Already engaged with top Bhubaneswar schools
@@ -188,7 +188,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* ------------------------------------------------------------ THE GAP */}
       <Section id="why">
